@@ -1,0 +1,17 @@
+build/
+*.o
+*.a
+*.so
+*.exe
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+.catcoin/
+*.log
+temp/
+tmp/
+__pycache__/
+*.pyc
+genesis-block-data.txt
